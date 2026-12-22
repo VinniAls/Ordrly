@@ -1,0 +1,55 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", sans-serif;
+
+  --color-brand-50: #F2F7FD;
+  --color-brand-100: #E5EFFB;
+  --color-brand-200: #CFE1F7;
+  --color-brand-300: #AFCDF0;
+  --color-brand-400: #8BB6E8;
+  --color-brand-500: #6D9FD8;
+  --color-brand-600: #5687C2;
+  --color-brand-700: #3F6FA8;
+
+  --color-page: #F7FAFE;
+  --color-surface: #FFFFFF;
+  --color-ink: #24364B;
+  --color-muted: #718096;
+  --color-line: #E5ECF5;
+}
+
+:root {
+  font-family: "Roboto", sans-serif;
+  color: var(--color-ink);
+  background: var(--color-page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
